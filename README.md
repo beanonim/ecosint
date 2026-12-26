@@ -1,4 +1,4 @@
-# esosint
+# ecosint
 EcoSint
 Отдельный OSINT-проект: полное OSINT-меню (48 функций) + парсер
 (whois / ip / subdomain / dump / admin). Своя БД, настройки, словари и импорт целей.
